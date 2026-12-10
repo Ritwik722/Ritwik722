@@ -32,10 +32,6 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-181717?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-181717?style=for-the-badge)
 
-### Databases & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-181717?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-181717?style=for-the-badge)
-
 ### Tools
 ![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
