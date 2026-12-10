@@ -29,27 +29,17 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Ritwik722&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Ritwik722&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ritwik722&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ritwik722&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ritwik722&theme=github-dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritwik722&theme=github_dark&hide_border=true&layout=compact" />
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Ritwik722&icon=0&color=13)](https://visitcount.itsvg.in)
 
-## ✍️ Quote
-
-> “Without data, you're just another person with an opinion.”
-
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ritwik722&color=181717&style=flat-square" />
