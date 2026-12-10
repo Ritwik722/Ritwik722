@@ -49,8 +49,6 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ritwik722&icon=0&color=13)](https://visitcount.itsvg.in)
-
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ritwik722&color=181717&style=flat-square" />
