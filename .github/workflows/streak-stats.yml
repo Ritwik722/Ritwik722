@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: streak-stats-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-streak:
     runs-on: ubuntu-latest
