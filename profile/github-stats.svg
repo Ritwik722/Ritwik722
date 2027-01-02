@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-label="GitHub statistics for Ritwik722">
+  <rect width="467" height="195" rx="10" fill="#0D0D0D"/>
+  <text x="24" y="38" fill="#FF6B2B" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Ritwik722's GitHub Stats</text>
+  <g fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="14">
+    <circle cx="25" cy="78" r="3" fill="#FF8C42"/>
+    <text x="38" y="83">Total Repositories</text>
+    <text x="435" y="83" text-anchor="end" font-weight="700">24</text>
+
+    <circle cx="25" cy="112" r="3" fill="#FF8C42"/>
+    <text x="38" y="117">Commits in last year</text>
+    <text x="435" y="117" text-anchor="end" font-weight="700">87</text>
+
+    <circle cx="25" cy="146" r="3" fill="#FF8C42"/>
+    <text x="38" y="151">Total Stars Earned</text>
+    <text x="435" y="151" text-anchor="end" font-weight="700">8</text>
+
+    <circle cx="25" cy="180" r="3" fill="#FF8C42"/>
+    <text x="38" y="185">Pull Requests</text>
+    <text x="435" y="185" text-anchor="end" font-weight="700">2</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-label="Top languages for Ritwik722">
+  <rect width="467" height="195" rx="10" fill="#0D0D0D"/>
+  <text x="24" y="38" fill="#FF6B2B" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Most Used Languages</text>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="13">
+    <rect x="24" y="58" width="419" height="12" rx="6" fill="#1A1A1A"/>
+    <rect x="24" y="58" width="205" height="12" rx="6" fill="#DA5B0B"/>
+    <rect x="229" y="58" width="85" height="12" fill="#3572A5"/>
+    <rect x="314" y="58" width="56" height="12" fill="#E34C26"/>
+    <rect x="370" y="58" width="46" height="12" fill="#F1E05A"/>
+    <rect x="416" y="58" width="27" height="12" rx="6" fill="#563D7C"/>
+
+    <circle cx="28" cy="98" r="5" fill="#DA5B0B"/><text x="40" y="102" fill="#FFFFFF">Jupyter Notebook</text>
+    <circle cx="245" cy="98" r="5" fill="#3572A5"/><text x="257" y="102" fill="#FFFFFF">Python</text>
+    <circle cx="28" cy="132" r="5" fill="#E34C26"/><text x="40" y="136" fill="#FFFFFF">HTML</text>
+    <circle cx="245" cy="132" r="5" fill="#F1E05A"/><text x="257" y="136" fill="#FFFFFF">JavaScript</text>
+    <circle cx="28" cy="166" r="5" fill="#563D7C"/><text x="40" y="170" fill="#FFFFFF">CSS</text>
+  </g>
+</svg>

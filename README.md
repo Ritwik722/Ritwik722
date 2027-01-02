@@ -107,9 +107,9 @@ ritwik = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ritwik722&show_icons=true&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=FF6B2B&icon_color=FF8C42&text_color=FFFFFF&ring_color=FF4500&border_radius=10" />
+<img height="180em" src="./profile/github-stats.svg" alt="GitHub statistics" />
 &nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritwik722&layout=compact&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=FF6B2B&text_color=FFFFFF&border_radius=10" />
+<img height="180em" src="./profile/top-languages.svg" alt="Top programming languages" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Ritwik722&theme=dark&hide_border=true&background=0D0D0D&stroke=FF4500&ring=FF6B2B&fire=FF8C42&currStreakLabel=FF6B2B&sideLabels=FF8C42&dates=666666&border_radius=10)](https://git.io/streak-stats)
 
